@@ -1,0 +1,40 @@
+{
+  "name": "MathGenius - Math Quiz App",
+  "short_name": "MathGenius",
+  "description": "Free Math Quiz App for Class 1 to 12 students. MCQs, Mock Tests and Timed Quizzes!",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050810",
+  "theme_color": "#00CFFF",
+  "lang": "en",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "categories": ["education", "utilities"],
+  "shortcuts": [
+    {
+      "name": "Class 1-2 Quiz",
+      "url": "/?quiz=class12",
+      "description": "Start Class 1-2 Math Quiz"
+    },
+    {
+      "name": "Mock Test",
+      "url": "/?quiz=mocktest",
+      "description": "Start a Mock Test"
+    }
+  ]
+}
